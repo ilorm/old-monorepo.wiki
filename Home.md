@@ -15,7 +15,7 @@ Welcome to the ilorm wiki!
 
 # Resources
 ## Connectors
-* [[Mongoose connector]]
+* [[MongoDB connector]]
 
 ## Plugins
 * [[SoftDelete]]
