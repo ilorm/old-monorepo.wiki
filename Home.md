@@ -1,0 +1,21 @@
+Welcome to the ilorm wiki!
+
+# Start with ilorm
+* [[Why a new ORM ?]]
+* [[Ilorm vs Mongoose]]
+* [[Some exemples]]
+* [[API]]
+
+# Advanced subject
+* [[Create a plugin]]
+* [[Create a connector]]
+* [[Contribute]]
+* [[Ilorm core architecture]]
+
+# Resources
+## Connectors
+* [[Mongoose connector]]
+
+## Plugins
+* [[SoftDelete]]
+* [[Depreciation]]
