@@ -3,6 +3,7 @@ Welcome to the ilorm wiki!
 # Start with ilorm
 * [[Why a new ORM ?]]
 * [[Ilorm vs Mongoose]]
+* [[Tuto - Start with ilorm]]
 * [[Some exemples]]
 * [[API]]
 
