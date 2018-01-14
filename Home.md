@@ -17,6 +17,7 @@ Welcome to the ilorm wiki!
 ## Connectors
 * [[MongoDB connector]]
 * [[PostgreSQL connector]]
+* [[Redis connector]]
 
 ## Plugins
 * [[SoftDelete]]
