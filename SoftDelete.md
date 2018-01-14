@@ -1,1 +1,1 @@
-See readme [Here](https://github.com/stombre/ilorm/blob/master/packages/ilorm-plugin-softDelete/README.md)
+[See readme here](https://github.com/stombre/ilorm/blob/master/packages/ilorm-plugin-softDelete/README.md)
