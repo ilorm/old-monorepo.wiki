@@ -1,0 +1,1 @@
+[See readme here](https://github.com/stombre/ilorm/blob/master/packages/ilorm-plugin-depreciation/README.md)
