@@ -16,7 +16,7 @@ The connector class is instantied when you bind the model with your database. Yo
 | find(`query`) | Retrieve multiple docs from the database with the given query|
 | findOne(`query`)| Retrieve one doc frome the database with the given query|
 | count(`query`) | Count number of docs which match the query |
-| update({`query`, `update`}) | Update multiple docs from the database with the given query|
+| update(`{query, update}`) | Update multiple docs from the database with the given query|
 | updateOne(`{query, update}`)| Update one doc frome the database with the given query|
 | remove(`query`) | Remove multiple docs from the database with the given query|
 | removeOne(`query`)| Remove one doc frome the database with the given query|
