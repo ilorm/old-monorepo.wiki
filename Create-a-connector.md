@@ -10,8 +10,8 @@ Connector are a specific kind of plugin. A connector need to have a Class "Conne
 The connector class is instantied when you bind the model with your database. You can imagine having one Connector instance per model used in a project. You can use the constructor to bind specific database connection or database collection (MongoDB) or table (SQL type) or a file (CSV database)...
 
 ## Required methods
-|:--------:|-------|
 | name   | description |
+|:--------:|-------|
 | create(`docs`)| Create docs into the database|
 | find(`query`) | Retrieve multiple docs from the database with the given query|
 | findOne(`query`)| Retrieve one doc frome the database with the given query|
