@@ -21,6 +21,6 @@ The connector class is instantied when you bind the model with your database. Yo
 | remove(`query`) | Remove multiple docs from the database with the given query|
 | removeOne(`query`)| Remove one doc frome the database with the given query|
 | stream(`query`)| Get a stream of document which match the query |
-| modelFactory(`{ ParentModel }`)| Create a Model matching the Connector|
-| queryFactory(`{ ParentQuery }`)| Create a Query matching the Connector|
+| modelFactory(`{ParentModel}`)| Create a Model matching the Connector|
+| queryFactory(`{ParentQuery}`)| Create a Query matching the Connector|
 
